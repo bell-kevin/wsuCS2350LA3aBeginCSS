@@ -47,13 +47,26 @@ table{
 }
 
 td,th{
-    border: solid 3px #f2dec9;
+    border: solid 3px #214f5c;
     padding: 8px 8px 8px 8px;
 }
 
 img{
     float: left;
     margin: 12px 8px 12px 8px;
+}
+
+ul.list{
+    list-style-type: square;
+}
+
+/* img {
+    float: left;
+    margin-right: 20px;
+} */
+
+h2.special2 {
+    clear: both;
 }
 
 #navlist{
