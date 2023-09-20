@@ -1,5 +1,5 @@
 # 
-
+![p](https://github.com/bell-kevin/wsuCS2350LA3aBeginCSS/blob/main/pic.PNG)
 
 == We're Using GitHub Under Protest ==
 
